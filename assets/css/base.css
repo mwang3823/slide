@@ -16,18 +16,18 @@
   --text: #111827;
   --muted: #4E6180;
 
-  --fs-hero: clamp(34px, min(5.2vw, 9vh), 92px);
-  --fs-h: clamp(24px, min(3.3vw, 5.6vh), 64px);
-  --fs-lead: clamp(15px, min(1.6vw, 2.7vh), 28px);
-  --fs-b: clamp(13px, min(1.15vw, 2vh), 21px);
-  --fs-s: clamp(11.5px, min(.92vw, 1.6vh), 17px);
+  --fs-hero: max(34px, min(5.2vw, 9vh));
+  --fs-h: max(24px, min(3.3vw, 5.6vh));
+  --fs-lead: max(15px, min(1.6vw, 2.7vh));
+  --fs-b: max(13px, min(1.15vw, 2vh));
+  --fs-s: max(11.5px, min(.92vw, 1.6vh));
 
-  --r: clamp(12px, 1.1vw, 20px);
+  --r: max(12px, min(1.1vw, 1.95vh));
   --shadow: 0 18px 40px -18px rgba(2, 12, 30, .75), 0 1px 0 rgba(255, 255, 255, .8) inset;
   /* chữ nằm ngoài thẻ (trên nền tối) */
   --on-dark: #FFFFFF;
   --on-dark-2: #B9D3F2;
-  --core: min(34vmin, 400px);
+  --core: 34vmin;
   --ease: cubic-bezier(.22, .8, .24, 1);
 }
 
@@ -64,7 +64,7 @@ img { display: block; max-width: none; }
   background: radial-gradient(closest-side, rgba(146, 223, 255, .16), rgba(146, 223, 255, 0)); }
 .b2 { width: 60vmax; height: 60vmax; right: -22vmax; bottom: -28vmax;
   background: radial-gradient(closest-side, rgba(46, 139, 234, .3), rgba(46, 139, 234, 0)); }
-.bg-wave { position: absolute; right: -2vw; bottom: -2vh; width: min(30vw, 520px); opacity: .9; }
+.bg-wave { position: absolute; right: -2vw; bottom: -2vh; width: min(30vw, 48vh); opacity: .9; }
 .bg-tint { display: none; position: absolute; inset: 0; opacity: 0;
   background: linear-gradient(160deg, rgba(21, 88, 184, 0) 20%, rgba(21, 88, 184, .08) 100%); }
 .bg-vig { position: absolute; inset: 0;
