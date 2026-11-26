@@ -9,9 +9,9 @@
 <link rel="preload" href="assets/fonts/bvp-vietnamese-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bvp-latin-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/img/hero-drop.webp" as="image">
-<link rel="stylesheet" href="assets/css/fonts.css?v=26">
-<link rel="stylesheet" href="assets/css/base.css?v=26">
-<link rel="stylesheet" href="assets/css/scenes.css?v=26">
+<link rel="stylesheet" href="assets/css/fonts.css?v=28">
+<link rel="stylesheet" href="assets/css/base.css?v=28">
+<link rel="stylesheet" href="assets/css/scenes.css?v=28">
 </head>
 <body>
 
@@ -148,7 +148,8 @@
     <div class="head"><div class="kick">Khái niệm</div><h2 class="h">Trợ lý số là gì?</h2><p class="lead"><em>AI Agent</em> nhận một vai trò cụ thể</p></div>
     <div class="prompt"><span class="av"><svg class="i"><use href="#i-user"/></svg></span>
       <div class="pstack">
-        <div class="pa"><small>Lãnh đạo hỏi</small><b>Hôm nay có gì cần chú ý?</b></div>
+        <div class="pa"><small>Hỏi một câu</small><b>“Nước yếu là gì?”</b></div>
+        <div class="pm"><small>Nhờ một việc</small><b>“Tóm tắt báo cáo này.”</b></div>
         <div class="pb"><small>Giao một mục tiêu</small><b class="typed">Phân tích phản ánh nước yếu tháng này và cho tôi biết khu vực nào cần chú ý.</b></div>
       </div>
     </div>
@@ -239,13 +240,13 @@
   <section class="stage s-chain" aria-label="Chuỗi công việc">
     <div class="head"><div class="kick">Cách làm việc</div><h2 class="h">1 câu hỏi → <em>cả chuỗi việc</em></h2></div>
     <svg class="ov wires" aria-hidden="true">
-      <path class="base" pathLength="1" data-d="M39 56 C42 56 42 54 45 54"/>
-      <path class="base" pathLength="1" data-d="M55 54 C58 54 58 56 61 56"/>
-      <path class="pulse pa" pathLength="1" data-d="M39 56 C42 56 42 54 45 54"/>
-      <path class="pulse pb" pathLength="1" data-d="M61 56 C58 56 58 54 55 54"/>
+      <path class="base" pathLength="1" data-d="M41 56 C43 56 43 54 45 54"/>
+      <path class="base" pathLength="1" data-d="M55 54 C57 54 57 56 59 56"/>
+      <path class="pulse pa" pathLength="1" data-d="M41 56 C43 56 43 54 45 54"/>
+      <path class="pulse pb" pathLength="1" data-d="M59 56 C57 56 57 54 55 54"/>
     </svg>
     <div class="core-cap c"><b>Trợ lý số</b></div>
-    <article class="case caseA card c" style="--x:-29;--y:6">
+    <article class="case caseA card c" style="--x:-27;--y:6">
       <header class="q"><span class="qi">?</span><p class="typed">Khu vực này đang có chuyện gì?</p></header>
       <div class="viz">
         <svg class="minimap" viewBox="0 0 120 60" aria-hidden="true">
@@ -259,7 +260,7 @@
       <div class="sec s1"><span class="sec-l">Trợ lý số tự lấy</span><div class="src"><span class="sr"><svg class="i"><use href="#i-headset"/></svg><em>KTKS / CSKH</em><svg class="i ok"><use href="#i-check"/></svg></span><span class="sr"><svg class="i"><use href="#i-map"/></svg><em>GIS</em><svg class="i ok"><use href="#i-check"/></svg></span><span class="sr"><svg class="i"><use href="#i-gauge"/></svg><em>Vận hành</em><svg class="i ok"><use href="#i-check"/></svg></span><span class="sr"><svg class="i"><use href="#i-alert"/></svg><em>Sự cố</em><svg class="i ok"><use href="#i-check"/></svg></span></div></div>
       <div class="sec s2"><span class="sec-l">Chuẩn bị sẵn</span><ol class="flow"><li class=""><i>1</i><b>Đề xuất kiểm tra</b></li><li class="gold"><i>2</i><b>Người phụ trách duyệt</b></li><li class=""><i>3</i><b>Tạo work order</b></li></ol></div>
     </article>
-    <article class="case caseB card c" style="--x:29;--y:6">
+    <article class="case caseB card c" style="--x:27;--y:6">
       <header class="q"><span class="qi">?</span><p class="typed">Vì sao hóa đơn tăng bất thường?</p></header>
       <div class="viz">
         <svg class="meter" viewBox="0 0 120 60" aria-hidden="true">
@@ -426,7 +427,57 @@
     </ul>
   </section>
 
-  <!-- 13 GIÁ TRỊ & KHÁC BIỆT -->
+  <!-- 13 NỀN TẢNG WAO AI AGENT PLATFORM -->
+  <section class="stage s-plat" aria-label="WAO AI Agent Platform">
+    <div class="head"><div class="kick">Nền tảng</div><h2 class="h">WAO <em>AI Agent Platform</em></h2><p class="lead">Nền tảng xây dựng &amp; vận hành các Trợ lý số</p></div>
+    <svg class="ov pf-ln" aria-hidden="true">
+      <path class="base cap" pathLength="1" data-d="M30 43.5 C30 50 40 52 45 55"/>
+      <path class="base cap" pathLength="1" data-d="M50 43.5 L50 50"/>
+      <path class="base cap" pathLength="1" data-d="M70 43.5 C70 50 60 52 55 55"/>
+      <path class="base in" pathLength="1" data-d="M31 59 C36 59 38 61 43 61"/>
+      <path class="pulse in" pathLength="1" data-d="M31 59 C36 59 38 61 43 61"/>
+      <path class="base out" pathLength="1" data-d="M57 61 C63 61 66 57 72 57"/>
+      <path class="pulse out" pathLength="1" data-d="M57 61 C63 61 66 57 72 57"/>
+    </svg>
+    <div class="pf-c card c" style="--x:-20;--y:-12"><span class="ico"><svg class="i"><use href="#i-bot"/></svg></span><b>Tạo Trợ lý số</b></div>
+    <div class="pf-c card c" style="--x:0;--y:-12"><span class="ico"><svg class="i"><use href="#i-link"/></svg></span><b>Kết nối dữ liệu &amp;<br>công cụ</b></div>
+    <div class="pf-c card gold c" style="--x:20;--y:-12"><span class="ico"><svg class="i"><use href="#i-shield"/></svg></span><b>Quản trị &amp;<br>kiểm soát</b></div>
+    <div class="pf-in c" style="--x:-31;--y:9">
+      <span class="pf-t card"><svg class="i"><use href="#i-clipboard"/></svg>Nghiệp vụ</span><span class="pf-t card"><svg class="i"><use href="#i-db"/></svg>Dữ liệu</span><span class="pf-t card"><svg class="i"><use href="#i-server"/></svg>Hệ thống</span>
+    </div>
+    <p class="pf-lb l c" style="--x:-31;--y:19.5">Doanh nghiệp đã có</p>
+    <div class="pf-out c" style="--x:31;--y:6">
+      <span class="pf-t card"><svg class="i"><use href="#i-trend"/></svg>Điều hành</span><span class="pf-t card"><svg class="i"><use href="#i-headset"/></svg>Khách hàng</span><span class="pf-t card"><svg class="i"><use href="#i-clip-check"/></svg>KTKS</span><span class="pf-t card"><svg class="i"><use href="#i-wrench"/></svg>Kỹ thuật</span>
+    </div>
+    <p class="pf-lb r c" style="--x:31;--y:19.5">Trợ lý số chuyên môn</p>
+    <span class="plat-cap c" style="--y:22.5">WAO AI Agent Platform</span>
+    <div class="pf-keep c" style="--y:32"><span class="no"><svg class="i"><use href="#i-x"/></svg>Không thay thế phần mềm đang vận hành</span><span class="add"><svg class="i"><use href="#i-spark"/></svg><span>Thêm <b>một lớp trí tuệ</b> trên hệ sinh thái hiện có</span></span></div>
+    <p class="pf-tl c" style="--y:31">Một nền tảng<svg class="i"><use href="#i-arrow"/></svg><em>Nhiều Trợ lý số chuyên môn</em></p>
+    <p class="pf-sub c" style="--y:38.5">Khai thác trên hệ sinh thái doanh nghiệp hiện có</p>
+  </section>
+
+  <!-- 14 TRỢ LÝ SỐ ĐƯỢC TẠO RA NHƯ THẾ NÀO -->
+  <section class="stage s-build" aria-label="Một Trợ lý số được tạo ra như thế nào">
+    <div class="head"><div class="kick">WAO AI Agent Platform</div><h2 class="h">Một Trợ lý số <em>được tạo ra như thế nào?</em></h2></div>
+    <div class="bh-br c" style="--x:12.25;--y:-14"></div>
+    <div class="bh c" style="--x:12.25;--y:-16.5"><svg class="i"><use href="#i-user"/></svg>Con người xác nhận</div>
+    <div class="bs card cx" style="--x:-38.5;--y:-12"><em class="n">01</em><span class="bi"><svg class="i"><use href="#i-target"/></svg></span><b>Xác định<br>vai trò</b><small>Phục&nbsp;vụ&nbsp;ai?&nbsp;· Làm&nbsp;việc&nbsp;gì?</small></div>
+    <div class="bs card cx" style="--x:-24;--y:-12"><em class="n">02</em><span class="bi"><svg class="i"><use href="#i-book"/></svg></span><b>Đưa tri thức<br>nghiệp vụ vào</b><small>Quy&nbsp;trình&nbsp;· Quy&nbsp;định&nbsp;· Tài&nbsp;liệu&nbsp;· Kinh&nbsp;nghiệm</small></div>
+    <div class="bs card cx" style="--x:-9.5;--y:-12"><em class="n">03</em><span class="bi"><svg class="i"><use href="#i-db"/></svg></span><b>Kết nối dữ liệu &amp;<br>công cụ</b><small>Dữ&nbsp;liệu&nbsp;· Hệ&nbsp;thống&nbsp;· Công&nbsp;cụ</small></div>
+    <div class="bs card gold cx" style="--x:5;--y:-12"><em class="n">04</em><span class="bi"><svg class="i"><use href="#i-lock"/></svg></span><b>Thiết lập quyền &amp;<br>quy tắc</b><small>Được&nbsp;xem&nbsp;gì?&nbsp;· Được&nbsp;làm&nbsp;gì?</small></div>
+    <div class="bs card cx" style="--x:19.5;--y:-12"><em class="n">05</em><span class="bi"><svg class="i"><use href="#i-clip-check"/></svg></span><b>Kiểm thử &amp;<br>phát hành</b><small>Câu&nbsp;hỏi&nbsp;thực&nbsp;tế&nbsp;· Đối&nbsp;chiếu&nbsp;dữ&nbsp;liệu&nbsp;· UAT</small></div>
+    <svg class="i bar c" style="--x:-31.25;--y:1"><use href="#i-arrow"/></svg>
+    <svg class="i bar c" style="--x:-16.75;--y:1"><use href="#i-arrow"/></svg>
+    <svg class="i bar c" style="--x:-2.25;--y:1"><use href="#i-arrow"/></svg>
+    <svg class="i bar c" style="--x:12.25;--y:1"><use href="#i-arrow"/></svg>
+    <svg class="i bar big c" style="--x:28.6;--y:1"><use href="#i-arrow"/></svg>
+    <div class="bplat c" style="--x:-9.5;--y:19">WAO AI Agent Platform</div>
+    <div class="bres card c" style="--x:35;--y:14"><b>Trợ lý số chuyên môn</b><small>Ví dụ:<br>Trợ lý dịch vụ khách hàng</small></div>
+    <ul class="bchk c" style="--y:27.5"><li><svg class="i"><use href="#i-check"/></svg>Đúng việc</li><li><svg class="i"><use href="#i-check"/></svg>Đúng dữ liệu</li><li><svg class="i"><use href="#i-check"/></svg>Đúng quyền</li></ul>
+    <p class="tag">Không chỉ tạo một AI → <em>thiết kế một Trợ lý số cho đúng một công việc</em></p>
+  </section>
+
+  <!-- 15 GIÁ TRỊ & KHÁC BIỆT -->
   <section class="stage s-value" aria-label="Giá trị và điểm khác biệt">
     <div class="head hA"><div class="kick">Giá trị</div><h2 class="h">Trợ lý số mang lại <em>giá trị</em> gì?</h2></div>
     <div class="head hB"><div class="kick">Điểm khác biệt</div><h2 class="h">WAO: không chỉ <em>tạo AI Agent</em></h2></div>
@@ -442,7 +493,7 @@
       <div class="gchips"><span><svg class="i"><use href="#i-bot"/></svg>Tạo Agent</span><span><svg class="i"><use href="#i-link"/></svg>Kết nối API</span><span><svg class="i"><use href="#i-lock"/></svg>Phân quyền</span></div>
       <div class="empty"><span><svg class="i"><use href="#i-box"/></svg></span><em>…nhưng nhận một <b>bộ công cụ trống</b></em></div>
     </div>
-    <p class="d1l c" style="--y:-20"><em class="n">01</em>Bắt đầu từ <b>nghiệp vụ cấp nước</b></p>
+    <p class="d1l c" style="--y:-20"><em class="n">01</em><span>Bắt đầu từ <b>nghiệp vụ cấp nước</b></span></p>
     <span class="dm c" style="--x:-18.4;--y:-1.9"><svg class="i"><use href="#i-users"/></svg>Khách hàng</span>
     <span class="dm c" style="--x:-14.6;--y:-7.6"><svg class="i"><use href="#i-search"/></svg>KTKS</span>
     <span class="dm c" style="--x:-8.0;--y:-11.6"><svg class="i"><use href="#i-drop"/></svg>Tiêu thụ</span>
@@ -464,13 +515,13 @@
     <p class="tag">Đóng gói <em>nghiệp vụ · tri thức · kinh nghiệm</em> cấp nước → Trợ lý số triển khai thực tế</p>
   </section>
 
-  <!-- 14 LỘ TRÌNH -->
+  <!-- 16 LỘ TRÌNH -->
   <section class="stage s-road" aria-label="Lộ trình triển khai">
     <div class="head hA"><div class="kick">Lộ trình</div><h2 class="h">Đừng bắt đầu bằng <em>“AI toàn công ty”</em></h2></div>
     <div class="head hB"><div class="kick">Nguyên tắc</div><h2 class="h">Nhỏ · <em>Chứng minh</em> · Mở rộng</h2></div>
     <svg class="ov road" aria-hidden="true">
-      <path class="rbase" data-d="M3 72 C18 76 22 58 34 60 S52 54 60 48 S80 36 97 26"/>
-      <path class="rdraw" pathLength="1" data-d="M3 72 C18 76 22 58 34 60 S52 54 60 48 S80 36 97 26"/>
+      <path class="rbase" data-d="M3 72 C18 76 22 58 34 60 S52 54 60 48 S78 37 92 28"/>
+      <path class="rdraw" pathLength="1" data-d="M3 72 C18 76 22 58 34 60 S52 54 60 48 S78 37 92 28"/>
     </svg>
     <span class="mk c"></span><span class="mk c"></span><span class="mk c"></span><span class="mk c"></span>
     <div class="ms card c"><em class="n">01</em><b>Chọn một bài toán thật</b><small>Hẹp nhưng thật</small><svg class="i big"><use href="#i-target"/></svg></div>
@@ -484,7 +535,7 @@
     </div>
   </section>
 
-  <!-- 15 TẦM NHÌN -->
+  <!-- 17 TẦM NHÌN -->
   <section class="stage s-end" aria-label="Tầm nhìn">
     <div class="head center"><div class="kick">Tầm nhìn</div><h2 class="h">Không thay thế con người — <em>trợ lý chuyên môn</em></h2></div>
     <div class="head center h3c"><div class="kick">WAO AI Agent Platform</div><h2 class="h">Kết nối qua <em>Dữ liệu · API · MCP</em></h2></div>
@@ -493,7 +544,7 @@
     <p class="fl c" style="--y:-2">Chuyển đổi số giúp doanh nghiệp <b>có dữ liệu</b></p>
     <p class="fl c" style="--y:8">Trợ lý số giúp con người <b>khai thác dữ liệu</b></p>
     <p class="fl c" style="--y:18">Nhiều trợ lý số → <b>lớp năng lực mới</b></p>
-    <p class="f2 c">AI không phải đích đến.<br><em>Đích đến là vận hành tốt hơn, phục vụ khách hàng tốt hơn.</em></p>
+    <p class="f2 c">AI không phải đích đến.<br><em>Đích đến là vận hành tốt hơn,<br>phục vụ khách hàng tốt hơn.</em></p>
     <p class="f3 c">Cảm ơn quý vị đã lắng nghe</p>
   </section>
 </main>
@@ -558,6 +609,8 @@
   <div class="scene" data-title="Lãnh đạo" data-beats="5" data-pause="1,2,3,4,5"></div>
   <div class="scene" data-title="Kiến trúc" data-beats="3" data-pause="1,3"></div>
   <div class="scene" data-title="Tin tưởng" data-beats="6" data-pause="1,3,5,6"></div>
+  <div class="scene" data-title="WAO AI Agent Platform" data-beats="5" data-pause="1,2,3,4,5"></div>
+  <div class="scene" data-title="Tạo một Trợ lý số" data-beats="3" data-pause="1,2,3"></div>
   <div class="scene" data-title="Giá trị & khác biệt" data-beats="11" data-pause="3,5,6,7,8,9,10,11"></div>
   <div class="scene" data-title="Lộ trình" data-beats="6" data-pause="3,5,6"></div>
   <div class="scene" data-title="Tầm nhìn" data-beats="5" data-pause="2,3,4,5"></div>
@@ -568,7 +621,7 @@
 <div id="progress" aria-hidden="true"><i></i></div>
 <div id="brand">WAO <span>AI Agent Platform</span></div>
 <nav id="dots" aria-label="Điều hướng cảnh"></nav>
-<div id="hud" aria-live="polite"><b id="hud-n">01</b><span>/ 15</span><em id="hud-t">Mở đầu</em></div>
+<div id="hud" aria-live="polite"><b id="hud-n">01</b><span>/ 17</span><em id="hud-t">Mở đầu</em></div>
 <div id="keys"><kbd>←</kbd><kbd>→</kbd> chuyển · <kbd>F</kbd> toàn màn hình · <kbd>N</kbd> ghi chú · <kbd>L</kbd> chế độ nhẹ</div>
 <nav id="ctrl" aria-label="Điều khiển trình chiếu">
   <button type="button" data-act="prev" aria-label="Bước trước"><svg class="i" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
@@ -580,24 +633,26 @@
 <aside id="notes" hidden><h3 id="notes-h">Nội dung nói</h3><div id="notes-body"></div></aside>
 <div id="toast" role="status"></div>
 
-<script src="assets/js/engine.js?v=26"></script>
-<script src="assets/js/core.js?v=26"></script>
-<script src="assets/js/scenes/01-hero.js?v=26"></script>
-<script src="assets/js/scenes/02-problem.js?v=26"></script>
-<script src="assets/js/scenes/03-agent.js?v=26"></script>
-<script src="assets/js/scenes/04-iwa.js?v=26"></script>
-<script src="assets/js/scenes/05-departments.js?v=26"></script>
-<script src="assets/js/scenes/06-chain.js?v=26"></script>
-<script src="assets/js/scenes/07-ktks.js?v=26"></script>
-<script src="assets/js/scenes/08-admin.js?v=26"></script>
-<script src="assets/js/scenes/09-customer.js?v=26"></script>
-<script src="assets/js/scenes/10-executive.js?v=26"></script>
-<script src="assets/js/scenes/11-architecture.js?v=26"></script>
-<script src="assets/js/scenes/12-trust.js?v=26"></script>
-<script src="assets/js/scenes/13-value.js?v=26"></script>
-<script src="assets/js/scenes/14-roadmap.js?v=26"></script>
-<script src="assets/js/scenes/15-closing.js?v=26"></script>
-<script src="assets/js/notes.js?v=26"></script>
-<script src="assets/js/main.js?v=26"></script>
+<script src="assets/js/engine.js?v=28"></script>
+<script src="assets/js/core.js?v=28"></script>
+<script src="assets/js/scenes/01-hero.js?v=28"></script>
+<script src="assets/js/scenes/02-problem.js?v=28"></script>
+<script src="assets/js/scenes/03-agent.js?v=28"></script>
+<script src="assets/js/scenes/04-iwa.js?v=28"></script>
+<script src="assets/js/scenes/05-departments.js?v=28"></script>
+<script src="assets/js/scenes/06-chain.js?v=28"></script>
+<script src="assets/js/scenes/07-ktks.js?v=28"></script>
+<script src="assets/js/scenes/08-admin.js?v=28"></script>
+<script src="assets/js/scenes/09-customer.js?v=28"></script>
+<script src="assets/js/scenes/10-executive.js?v=28"></script>
+<script src="assets/js/scenes/11-architecture.js?v=28"></script>
+<script src="assets/js/scenes/12-trust.js?v=28"></script>
+<script src="assets/js/scenes/13-platform.js?v=28"></script>
+<script src="assets/js/scenes/14-build.js?v=28"></script>
+<script src="assets/js/scenes/15-value.js?v=28"></script>
+<script src="assets/js/scenes/16-roadmap.js?v=28"></script>
+<script src="assets/js/scenes/17-closing.js?v=28"></script>
+<script src="assets/js/notes.js?v=28"></script>
+<script src="assets/js/main.js?v=28"></script>
 </body>
 </html>

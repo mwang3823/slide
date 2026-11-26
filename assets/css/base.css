@@ -81,6 +81,7 @@ img { display: block; max-width: none; }
 }
 .stage.vis { visibility: visible; }
 .stage > * { position: absolute; }
+.stage small, .stage p { text-wrap-style: pretty; }
 .c { transform: translate(-50%, -50%); }
 [style*="--x"], [style*="--y"] { left: calc(50% + var(--x, 0) * 1vw); top: calc(50% + var(--y, 0) * 1vh); }
 [style*="--px"] { left: calc(50% + var(--px) * 1vmin); top: calc(56% + var(--py) * 1vmin); }

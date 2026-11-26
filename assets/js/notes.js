@@ -73,6 +73,18 @@ window.NOTES = [
     'Vì vậy cần Golden Dataset, nguồn rõ ràng, audit, phân quyền và human approval. Agent doanh nghiệp phải kiểm chứng được, không chỉ “nghe có vẻ đúng”.',
   ],
   [
+    'Ở phần trước, chúng ta đã nói về khái niệm Trợ lý số và các tình huống mà AI Agent có thể hỗ trợ trong doanh nghiệp cấp nước. Vậy để triển khai các Trợ lý số đó một cách bài bản, chúng tôi xây dựng <b>WAO AI Agent Platform</b>.',
+    'Có thể hiểu đơn giản, đây là một nền tảng trung tâm để doanh nghiệp <b>tạo, kết nối và quản trị các Trợ lý số chuyên môn</b>.',
+    'Nền tảng khai thác những gì doanh nghiệp đã có: nghiệp vụ, dữ liệu và các hệ thống hiện hữu. Trên nền tảng đó, chúng ta có thể tạo ra nhiều Trợ lý số phục vụ những công việc khác nhau.',
+    'Điểm quan trọng là WAO AI Agent Platform không nhằm thay thế các phần mềm đang vận hành. Nó tạo thêm <b>một lớp trí tuệ</b> trên hệ sinh thái hiện có, để con người có thể khai thác dữ liệu và hệ thống theo cách tự nhiên, nhanh hơn và thuận tiện hơn.',
+    'Có thể tóm lại rất đơn giản: <b>Một nền tảng — nhiều Trợ lý số chuyên môn.</b>',
+  ],
+  [
+    'Nhưng một Trợ lý số không phải chỉ là đặt tên cho một AI hoặc viết một prompt rồi đưa vào sử dụng. Để tạo ra một Trợ lý số thực sự phục vụ được công việc, chúng tôi đi qua một quy trình có kiểm soát.<br><br><b>Bước đầu tiên là xác định vai trò:</b> Trợ lý này phục vụ ai và hỗ trợ công việc gì.<br><br><b>Bước thứ hai là đưa tri thức nghiệp vụ vào:</b> các quy trình, quy định, tài liệu và kinh nghiệm cần thiết để Agent hiểu cách công việc được thực hiện.<br><br><b>Bước thứ ba là kết nối dữ liệu và công cụ:</b> để Trợ lý có thể tra cứu và sử dụng đúng nguồn thông tin của doanh nghiệp.',
+    '<b>Bước thứ tư là thiết lập quyền và quy tắc:</b> Trợ lý được xem gì, được làm gì và những việc nào bắt buộc phải có con người xác nhận.<br><br>Và cuối cùng là <b>kiểm thử và phát hành</b>. Agent phải được kiểm tra bằng các câu hỏi thực tế, đối chiếu với dữ liệu và được người dùng nghiệp vụ xác nhận trước khi đưa vào sử dụng.',
+    'Vì vậy, mục tiêu không phải là tạo ra một AI biết mọi thứ. Mục tiêu là <b>thiết kế một Trợ lý số cho đúng một công việc — đúng việc, đúng dữ liệu và đúng quyền.</b>',
+  ],
+  [
     'Cuối cùng, câu hỏi quan trọng nhất: Trợ lý số mang lại giá trị gì cho công việc hằng ngày?',
     'Thứ nhất, giảm thời gian tìm và tổng hợp: gom nhiều bước tra cứu, lọc, xuất, ghép thành một luồng ngắn.',
     'Thứ hai, phát hiện vấn đề sớm hơn: khiếu nại lặp lại, hồ sơ quá hạn, tiêu thụ bất thường, khu vực nhiều phản ánh.',
