@@ -73,6 +73,14 @@ window.NOTES = [
     'Vì vậy cần Golden Dataset, nguồn rõ ràng, audit, phân quyền và human approval. Agent doanh nghiệp phải kiểm chứng được, không chỉ “nghe có vẻ đúng”.',
   ],
   [
+    'Cuối cùng, câu hỏi quan trọng nhất: Trợ lý số mang lại giá trị gì cho công việc hằng ngày?',
+    'Thứ nhất, giảm thời gian tìm và tổng hợp: gom nhiều bước tra cứu, lọc, xuất, ghép thành một luồng ngắn.',
+    'Thứ hai, phát hiện vấn đề sớm hơn: khiếu nại lặp lại, hồ sơ quá hạn, tiêu thụ bất thường, khu vực nhiều phản ánh.',
+    'Thứ ba, hỗ trợ ra quyết định: AI không thay người quản lý, nhưng đối chiếu, tổng hợp bối cảnh, chỉ ra điểm cần chú ý.',
+    'Thứ tư, tự động hóa bước phù hợp: bản nháp, nhắc việc, chuẩn bị nhiệm vụ, báo cáo, workflow sau phê duyệt.',
+    'Giá trị không nằm ở “có AI”, mà ở việc giúp con người làm việc nhanh hơn, chủ động hơn, có ngữ cảnh hơn. AI trở thành một phần cách doanh nghiệp vận hành.',
+  ],
+  [
     'Ở phần trước, chúng ta đã nói về khái niệm Trợ lý số và các tình huống mà AI Agent có thể hỗ trợ trong doanh nghiệp cấp nước. Vậy để triển khai các Trợ lý số đó một cách bài bản, chúng tôi xây dựng <b>WAO AI Agent Platform</b>.',
     'Có thể hiểu đơn giản, đây là một nền tảng trung tâm để doanh nghiệp <b>tạo, kết nối và quản trị các Trợ lý số chuyên môn</b>.',
     'Nền tảng khai thác những gì doanh nghiệp đã có: nghiệp vụ, dữ liệu và các hệ thống hiện hữu. Trên nền tảng đó, chúng ta có thể tạo ra nhiều Trợ lý số phục vụ những công việc khác nhau.',
@@ -85,12 +93,6 @@ window.NOTES = [
     'Vì vậy, mục tiêu không phải là tạo ra một AI biết mọi thứ. Mục tiêu là <b>thiết kế một Trợ lý số cho đúng một công việc — đúng việc, đúng dữ liệu và đúng quyền.</b>',
   ],
   [
-    'Cuối cùng, câu hỏi quan trọng nhất: Trợ lý số mang lại giá trị gì cho công việc hằng ngày?',
-    'Thứ nhất, giảm thời gian tìm và tổng hợp: gom nhiều bước tra cứu, lọc, xuất, ghép thành một luồng ngắn.',
-    'Thứ hai, phát hiện vấn đề sớm hơn: khiếu nại lặp lại, hồ sơ quá hạn, tiêu thụ bất thường, khu vực nhiều phản ánh.',
-    'Thứ ba, hỗ trợ ra quyết định: AI không thay người quản lý, nhưng đối chiếu, tổng hợp bối cảnh, chỉ ra điểm cần chú ý.',
-    'Thứ tư, tự động hóa bước phù hợp: bản nháp, nhắc việc, chuẩn bị nhiệm vụ, báo cáo, workflow sau phê duyệt.',
-    'Giá trị không nằm ở “có AI”, mà ở việc giúp con người làm việc nhanh hơn, chủ động hơn, có ngữ cảnh hơn. AI trở thành một phần cách doanh nghiệp vận hành.',
     'Nếu chỉ nói tạo Agent, kết nối API hay phân quyền thì hiện nay nhiều nền tảng AI đã làm được.',
     'Điểm chúng tôi muốn đi xa hơn là: WAO xây Agent bắt đầu từ nghiệp vụ cấp nước. Agent không nhận một bộ công cụ trống, mà được trang bị những năng lực đúng với từng bài toán: khách hàng, KTKS, tiêu thụ, công nợ, kỹ thuật, GIS hay điều hành.',
     'Điểm thứ hai, chúng tôi muốn biến kinh nghiệm của người giỏi thành năng lực dùng chung. Một chuyên gia chuẩn hóa cách làm một lần, nhiều nhân sự sau đó khai thác cùng cách hiểu, cùng quy tắc và cùng chuẩn đầu ra.',

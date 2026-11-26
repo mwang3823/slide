@@ -1,8 +1,8 @@
-/* 13 · WAO AI Agent Platform — 5 ý
+/* 14 · WAO AI Agent Platform — 5 ý
  * 1: giới thiệu nền tảng (lõi ở giữa) · 2: tạo · kết nối · quản trị
  * 3: khai thác nghiệp vụ, dữ liệu, hệ thống sẵn có → nhiều trợ lý chuyên môn
  * 4: không thay thế phần mềm, thêm một lớp trí tuệ · 5: một nền tảng → nhiều trợ lý số */
-E.def(12, (S) => {
+E.def(13, (S) => {
   const { t, $$ } = S, b = S.beat;
   const end = (sel, d = 0) => t(sel, [[0.945 + d, { o: 1 }], [1.03 + d, { o: 0 }]]);
   const draw = (sel, u0, u1) => t(sel, [[u0, { dash: 0 }], [u1, { dash: 1 }], [0.945, { dash: 1 }], [1.0, { dash: 0 }]]);

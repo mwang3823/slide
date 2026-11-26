@@ -1,8 +1,8 @@
-/* 14 · Một Trợ lý số được tạo ra như thế nào? — 3 ý
+/* 15 · Một Trợ lý số được tạo ra như thế nào? — 3 ý
  * 1: quy trình có kiểm soát — năm bước hiện liền một mạch
  * 2: bước 04–05 có con người xác nhận → lõi hiện thành Trợ lý số chuyên môn
  * 3: đúng việc · đúng dữ liệu · đúng quyền */
-E.def(13, (S) => {
+E.def(14, (S) => {
   const { t, $$ } = S, b = S.beat;
   const end = (sel) => t(sel, [[0.945, { o: 1 }], [1.03, { o: 0 }]]);
 
