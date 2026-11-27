@@ -115,6 +115,6 @@ window.NOTES = [
     'AI không phải đích đến. Đích đến vẫn là vận hành tốt hơn và phục vụ khách hàng tốt hơn. Xin cảm ơn.',
   ],
   [
-    'Xin chân thành cảm ơn quý lãnh đạo và các anh chị đồng nghiệp đã dành thời gian lắng nghe. Rất mong nhận được câu hỏi và góc nhìn từ quý vị — đặc biệt là những bài toán thực tế tại đơn vị. Nếu cần trao đổi thêm sau buổi hôm nay, quý vị có thể quét mã QR để kết nối Zalo hoặc gọi số 0987 960 024.',
+    'Xin chân thành cảm ơn quý lãnh đạo và các anh chị đồng nghiệp đã dành thời gian lắng nghe. Rất mong nhận được câu hỏi và góc nhìn từ Anh/Chị — đặc biệt là những bài toán thực tế tại đơn vị. Nếu cần trao đổi thêm sau buổi hôm nay, Anh/Chị có thể quét mã QR để kết nối Zalo hoặc gọi số 0987 960 024.',
   ],
 ];
