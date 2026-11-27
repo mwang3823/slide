@@ -1,6 +1,6 @@
 /* 11 · Tầm nhìn — 5 ý
  * 1: không thay thế người làm cấp nước · 2: nhiều trợ lý → hệ sinh thái nhân sự số
- * 3: nền tảng WAO (dữ liệu · API · MCP) · 4: ba câu kết · 5: AI không phải đích đến + cảm ơn */
+ * 3: nền tảng WAO (dữ liệu · API · MCP) · 4: ba câu kết · 5: AI không phải đích đến */
 E.def(17, (S) => {
   const { t, $$ } = S, b = S.beat;
 
@@ -32,5 +32,5 @@ E.def(17, (S) => {
 
   $$('.fl').forEach((el, k) => t([el], [[b(4, 0.3 + k * 0.2), { o: 0, y: 20 }], [b(4, 0.5 + k * 0.2), { o: 1, y: 0 }], [b(5, 0), { o: 1 }], [b(5, 0.3), { o: 0, y: -16 }]]));
   t('.f2', [[b(5, 0.25), { o: 0, y: 30, blur: 6 }], [b(5, 0.6), { o: 1, y: 0, blur: 0 }, 'o']]);
-  t('.f3', [[b(5, 0.6), { o: 0, y: 16 }], [b(5, 0.9), { o: 1, y: 0 }]]);
+  t('.f2', [[0.95, { o: 1 }], [1.03, { o: 0, y: -20 }]]);
 });
